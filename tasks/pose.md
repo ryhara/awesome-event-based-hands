@@ -9,7 +9,7 @@
 
 15 papers · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2021](#2021)
 
-Other tasks: [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (11) · [hand-object](hand-object.md) (5) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
+Other tasks: [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (12) · [hand-object](hand-object.md) (5) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
 
 ## Papers
 

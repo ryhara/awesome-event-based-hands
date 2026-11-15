@@ -9,7 +9,7 @@ Hand-object interaction and manipulation.
 
 5 papers · [2026](#2026) · [2024](#2024) · [2023](#2023)
 
-Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (11) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
+Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (12) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
 
 ## Papers
 

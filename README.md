@@ -7,9 +7,9 @@ A curated list of papers on **hands and event cameras**: 3D hand pose / mesh est
 
 **Searchable version (filter by year, venue, type, task, tag): https://ryhara.github.io/awesome-event-based-hands/**
 
-55 papers · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2017](#2017) · [2014](#2014) · [2011](#2011)
+56 papers · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2017](#2017) · [2014](#2014) · [2011](#2011)
 
-By task (each link is a Markdown page with only that task's papers): [pose](tasks/pose.md) (15) · [mesh](tasks/mesh.md) (10) · [tracking](tasks/tracking.md) (9) · [detection](tasks/detection.md) (5) · [segmentation](tasks/segmentation.md) (2) · [gesture recognition](tasks/gesture-recognition.md) (17) · [sign language](tasks/sign-language.md) (11) · [hand-object](tasks/hand-object.md) (5) · [action recognition](tasks/action-recognition.md) (3) · [dataset](tasks/dataset.md) (32) · [simulation](tasks/simulation.md) (2)
+By task (each link is a Markdown page with only that task's papers): [pose](tasks/pose.md) (15) · [mesh](tasks/mesh.md) (10) · [tracking](tasks/tracking.md) (9) · [detection](tasks/detection.md) (5) · [segmentation](tasks/segmentation.md) (2) · [gesture recognition](tasks/gesture-recognition.md) (17) · [sign language](tasks/sign-language.md) (12) · [hand-object](tasks/hand-object.md) (5) · [action recognition](tasks/action-recognition.md) (3) · [dataset](tasks/dataset.md) (32) · [simulation](tasks/simulation.md) (2)
 
 ## Papers
 
@@ -62,6 +62,10 @@ By task (each link is a Markdown page with only that task's papers): [pose](task
 - `arXiv 2026` **EventHOI: Event-Driven Resource-Efficient Hand-Object Interaction Logging on Smartglasses**  
   Le Zhang, Kailai Cui, Hao Chen, Vlad Roznyatovskiy, Jianzhong Zhang, Anhong Guo, Kang G. Shin, Ke Sun  
   [[Project]](https://eventhoi.github.io) [[arXiv]](https://arxiv.org/abs/2611.09089) · Task: [hand-object](tasks/hand-object.md), [action recognition](tasks/action-recognition.md), [dataset](tasks/dataset.md)
+
+- `Complex Eng. Syst. 2026` **GANet: multi-modal adaptation continuous sign language recognition via gloss-aware network**  
+  Qi Chu, Shuang Xu, Yuehang Wang, Yongji Zhang, Qianren Guo, Hongde Qin, Yu Jiang  
+  [[DOI]](https://doi.org/10.20517/ces.2025.79) · Task: [sign language](tasks/sign-language.md)
 
 ### 2025
 

@@ -7,11 +7,17 @@ Sign language recognition and translation.
 
 [← Back to the full list](../README.md) · [Filter on the web page](https://ryhara.github.io/awesome-event-based-hands/#task=sign%20language)
 
-11 papers · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2020](#2020) · [2019](#2019) · [2017](#2017)
+12 papers · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2020](#2020) · [2019](#2019) · [2017](#2017)
 
 Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [hand-object](hand-object.md) (5) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
 
 ## Papers
+
+### 2026
+
+- `Complex Eng. Syst. 2026` **GANet: multi-modal adaptation continuous sign language recognition via gloss-aware network**  
+  Qi Chu, Shuang Xu, Yuehang Wang, Yongji Zhang, Qianren Guo, Hongde Qin, Yu Jiang  
+  [[DOI]](https://doi.org/10.20517/ces.2025.79) · Task: [sign language](sign-language.md)
 
 ### 2025
 

@@ -139,6 +139,15 @@
   arxiv: 2611.09089
   tags: [egocentric, wearable, hand-object interaction, rgb-event fusion, IMU]
 
+- title: "GANet: multi-modal adaptation continuous sign language recognition via gloss-aware network"
+  authors: [Qi Chu, Shuang Xu, Yuehang Wang, Yongji Zhang, Qianren Guo, Hongde Qin, Yu Jiang]
+  venue: Complex Eng. Syst.
+  year: 2026
+  type: journal
+  task: [sign language]
+  doi: 10.20517/ces.2025.79
+  tags: [rgb-event fusion, multimodal]
+
 # ---------------------------------------------------------------- 2025
 - title: "EventEgoHands: Event-based Egocentric 3D Hand Mesh Reconstruction"
   authors: [Ryosei Hara, Wataru Ikeda, Masashi Hatano, Mariko Isogawa]

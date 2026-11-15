@@ -9,7 +9,7 @@ Event simulators and synthetic data pipelines for hands.
 
 2 papers · [2021](#2021)
 
-Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (11) · [hand-object](hand-object.md) (5) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32)
+Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (12) · [hand-object](hand-object.md) (5) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32)
 
 ## Papers
 
