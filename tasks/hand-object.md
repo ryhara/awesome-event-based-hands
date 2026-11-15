@@ -7,9 +7,9 @@ Hand-object interaction and manipulation.
 
 [← Back to the full list](../README.md) · [Filter on the web page](https://ryhara.github.io/awesome-event-based-hands/#task=hand-object)
 
-4 papers · [2026](#2026) · [2024](#2024) · [2023](#2023)
+5 papers · [2026](#2026) · [2024](#2024) · [2023](#2023)
 
-Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (11) · [action recognition](action-recognition.md) (2) · [dataset](dataset.md) (31) · [simulation](simulation.md) (2)
+Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (11) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
 
 ## Papers
 
@@ -18,6 +18,10 @@ Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking
 - `IEEE TBIOM 2026` **Event-Enhanced Hand Behavior Modeling: Toward Robust Dexterous Hand Motion Transfer**  
   Shaochen Wang, Kang Chen  
   [[DOI]](https://doi.org/10.1109/TBIOM.2026.3665391) · Task: [pose](pose.md), [hand-object](hand-object.md), [dataset](dataset.md)
+
+- `arXiv 2026` **EventHOI: Event-Driven Resource-Efficient Hand-Object Interaction Logging on Smartglasses**  
+  Le Zhang, Kailai Cui, Hao Chen, Vlad Roznyatovskiy, Jianzhong Zhang, Anhong Guo, Kang G. Shin, Ke Sun  
+  [[Project]](https://eventhoi.github.io) [[arXiv]](https://arxiv.org/abs/2611.09089) · Task: [hand-object](hand-object.md), [action recognition](action-recognition.md), [dataset](dataset.md)
 
 ### 2024
 

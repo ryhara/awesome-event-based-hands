@@ -7,9 +7,9 @@ Egocentric / hand-object action recognition where hands are the main actor.
 
 [← Back to the full list](../README.md) · [Filter on the web page](https://ryhara.github.io/awesome-event-based-hands/#task=action%20recognition)
 
-2 papers · [2026](#2026) · [2022](#2022)
+3 papers · [2026](#2026) · [2022](#2022)
 
-Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (11) · [hand-object](hand-object.md) (4) · [dataset](dataset.md) (31) · [simulation](simulation.md) (2)
+Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (11) · [hand-object](hand-object.md) (5) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
 
 ## Papers
 
@@ -18,6 +18,10 @@ Other tasks: [pose](pose.md) (15) · [mesh](mesh.md) (10) · [tracking](tracking
 - `ECCV 2026` **Cooking beyond Frames: A Stereo Event Camera Dataset in the Kitchen**  
   Chengming Feng, Hesam Araghi, Liming Zheng, Julien Dupeyroux, Xucong Zhang, Jan van Gemert, Nergis Tömen  
   [[Project]](https://chengmingf.github.io/EventKitchen.github.io/) [[arXiv]](https://arxiv.org/abs/2608.04865) [[Code]](https://github.com/ChengmingF/EventKitchen_toolkit) · Task: [action recognition](action-recognition.md), [dataset](dataset.md)
+
+- `arXiv 2026` **EventHOI: Event-Driven Resource-Efficient Hand-Object Interaction Logging on Smartglasses**  
+  Le Zhang, Kailai Cui, Hao Chen, Vlad Roznyatovskiy, Jianzhong Zhang, Anhong Guo, Kang G. Shin, Ke Sun  
+  [[Project]](https://eventhoi.github.io) [[arXiv]](https://arxiv.org/abs/2611.09089) · Task: [hand-object](hand-object.md), [action recognition](action-recognition.md), [dataset](dataset.md)
 
 ### 2022
 

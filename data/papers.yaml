@@ -129,6 +129,16 @@
   arxiv: 2606.07431
   tags: [egocentric, wearable]
 
+- title: "EventHOI: Event-Driven Resource-Efficient Hand-Object Interaction Logging on Smartglasses"
+  authors: [Le Zhang, Kailai Cui, Hao Chen, Vlad Roznyatovskiy, Jianzhong Zhang, Anhong Guo, Kang G. Shin, Ke Sun]
+  venue: arXiv
+  year: 2026
+  type: preprint
+  task: [hand-object, action recognition, dataset]
+  project: https://eventhoi.github.io
+  arxiv: 2611.09089
+  tags: [egocentric, wearable, hand-object interaction, rgb-event fusion, IMU]
+
 # ---------------------------------------------------------------- 2025
 - title: "EventEgoHands: Event-based Egocentric 3D Hand Mesh Reconstruction"
   authors: [Ryosei Hara, Wataru Ikeda, Masashi Hatano, Mariko Isogawa]
