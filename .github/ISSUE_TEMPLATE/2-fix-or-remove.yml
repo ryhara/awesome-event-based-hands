@@ -1,0 +1,37 @@
+name: Correct or remove an entry
+description: Report a mistake (title, authors, venue, year, link, task, ...), a broken link, or ask for an entry to be removed.
+title: "[Fix] "
+labels: [correction]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Correct wrong information
+        - Fix a broken link
+        - Remove the entry
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change
+      description: For a correction, give the field, the current value and the correct value. For a removal, give the reason.
+      placeholder: |
+        Field: venue
+        Current: arXiv 2025
+        Correct: CVPR 2026
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where the correct information can be checked (DOI page, proceedings, arXiv, ...).

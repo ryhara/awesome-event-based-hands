@@ -1,0 +1,83 @@
+name: Add a paper
+description: Suggest a paper on hands and event cameras for the list.
+title: "[Add] "
+labels: [addition]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion! Fill in what you know; the maintainers will check the paper and add the entry to `data/papers.yaml`.
+        Pull requests that edit `data/papers.yaml` directly are also welcome.
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      placeholder: First Author, Second Author
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue and year
+      description: Short venue name; use "arXiv" for preprints.
+      placeholder: CVPR 2024
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Publication type
+      options: [conference, journal, workshop, preprint]
+    validations:
+      required: true
+  - type: checkboxes
+    id: task
+    attributes:
+      label: Task
+      description: Select all that apply.
+      options:
+        - label: pose
+        - label: mesh
+        - label: tracking
+        - label: detection
+        - label: segmentation
+        - label: gesture recognition
+        - label: sign language
+        - label: hand-object
+        - label: action recognition
+        - label: dataset
+        - label: simulation
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Any of DOI, project page, arXiv and code.
+      placeholder: |
+        DOI: 10.1109/xxxx
+        Project: https://...
+        arXiv: 2403.07346
+        Code: https://github.com/...
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags (optional)
+      placeholder: egocentric, stereo
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the list and the existing issues, and this paper is not there yet.
+          required: true

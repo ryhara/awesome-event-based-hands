@@ -1,0 +1,10 @@
+name: Other question or feedback
+description: Anything that is not an addition or a correction.
+labels: [question]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+    validations:
+      required: true
