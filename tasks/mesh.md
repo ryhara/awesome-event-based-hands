@@ -17,7 +17,7 @@ Other tasks: [pose](pose.md) (16) · [tracking](tracking.md) (9) · [detection](
 
 - `WACV 2027` **SEAM: Learning Pixel-to-Surface Correspondences across Events and Frames**  
   Samuel Hodgson, Sangyun Shin, Niki Trigoni, Andrew Markham  
-  [[DOI]](https://openaccess.thecvf.com/content/WACV2027/papers/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.pdf) · Task: [mesh](mesh.md)
+  [[Paper]](https://openaccess.thecvf.com/content/WACV2027/html/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.html) · Task: [mesh](mesh.md)
 
 ### 2026
 

@@ -21,7 +21,7 @@ By task (each link is a Markdown page with only that task's papers): [pose](task
 
 - `WACV 2027` **SEAM: Learning Pixel-to-Surface Correspondences across Events and Frames**  
   Samuel Hodgson, Sangyun Shin, Niki Trigoni, Andrew Markham  
-  [[DOI]](https://openaccess.thecvf.com/content/WACV2027/papers/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.pdf) · Task: [mesh](tasks/mesh.md)
+  [[Paper]](https://openaccess.thecvf.com/content/WACV2027/html/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.html) · Task: [mesh](tasks/mesh.md)
 
 ### 2026
 
@@ -289,6 +289,7 @@ All papers live in [`data/papers.yaml`](https://github.com/ryhara/awesome-event-
                          #   segmentation | gesture recognition | sign language | action recognition |
                          #   dataset | simulation
   doi: 10.1109/xxxx      # optional (DOI or URL)
+  paper: https://...     # optional (official paper page URL when there is no DOI)
   project: https://...   # optional
   arxiv: 2403.07346      # optional (arXiv ID or URL)
   code: https://...      # optional

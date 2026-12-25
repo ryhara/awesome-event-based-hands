@@ -13,6 +13,7 @@
 #                                       #   gesture recognition | sign language | action recognition |
 #                                       #   dataset | simulation
 #     doi: 10.1109/xxxx                 # optional, DOI or full URL
+#     paper: https://...                # optional, official paper page URL when there is no DOI (e.g. CVF open access)
 #     project: https://...              # optional, project page URL
 #     arxiv: 2403.07346                 # optional, arXiv ID or full URL
 #     code: https://github.com/...      # optional, code URL
@@ -37,7 +38,7 @@
   year: 2027
   type: conference
   task: [mesh]
-  doi: https://openaccess.thecvf.com/content/WACV2027/papers/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.pdf  # CVF open access PDF; replace with the IEEE Xplore DOI once assigned
+  paper: https://openaccess.thecvf.com/content/WACV2027/html/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.html
   tags: [dense correspondence, cross-modal, surface embedding, human body]  # dense pixel-to-surface (MANO / SMPL) correspondence, evaluated on EvRealHands and MMHPSD
 
 # ---------------------------------------------------------------- 2026

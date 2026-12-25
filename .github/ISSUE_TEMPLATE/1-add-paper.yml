@@ -57,9 +57,10 @@ body:
     id: links
     attributes:
       label: Links
-      description: Any of DOI, project page, arXiv and code.
+      description: Any of DOI, paper page (when there is no DOI), project page, arXiv and code.
       placeholder: |
         DOI: 10.1109/xxxx
+        Paper: https://...
         Project: https://...
         arXiv: 2403.07346
         Code: https://github.com/...

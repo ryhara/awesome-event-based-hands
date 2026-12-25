@@ -47,7 +47,7 @@ TASK_DESCRIPTIONS = {
 }
 TASKS = tuple(TASK_DESCRIPTIONS)
 # Link keys in display order -> label shown in README / site.
-LINKS = {"doi": "DOI", "project": "Project", "arxiv": "arXiv", "code": "Code"}
+LINKS = {"doi": "DOI", "paper": "Paper", "project": "Project", "arxiv": "arXiv", "code": "Code"}
 REQUIRED = ("title", "authors", "venue", "year", "type", "task")
 ALLOWED = set(REQUIRED) | set(LINKS) | {"tags"}
 
