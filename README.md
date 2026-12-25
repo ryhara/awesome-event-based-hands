@@ -7,11 +7,21 @@ A curated list of papers on **hands and event cameras**: 3D hand pose / mesh est
 
 **Searchable version (filter by year, venue, type, task, tag): https://ryhara.github.io/awesome-event-based-hands/**
 
-56 papers · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2017](#2017) · [2014](#2014) · [2011](#2011)
+58 papers · [2027](#2027) · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2017](#2017) · [2014](#2014) · [2011](#2011)
 
-By task (each link is a Markdown page with only that task's papers): [pose](tasks/pose.md) (15) · [mesh](tasks/mesh.md) (10) · [tracking](tasks/tracking.md) (9) · [detection](tasks/detection.md) (5) · [segmentation](tasks/segmentation.md) (2) · [gesture recognition](tasks/gesture-recognition.md) (17) · [sign language](tasks/sign-language.md) (12) · [hand-object](tasks/hand-object.md) (5) · [action recognition](tasks/action-recognition.md) (3) · [dataset](tasks/dataset.md) (32) · [simulation](tasks/simulation.md) (2)
+By task (each link is a Markdown page with only that task's papers): [pose](tasks/pose.md) (16) · [mesh](tasks/mesh.md) (11) · [tracking](tasks/tracking.md) (9) · [detection](tasks/detection.md) (5) · [segmentation](tasks/segmentation.md) (2) · [gesture recognition](tasks/gesture-recognition.md) (17) · [sign language](tasks/sign-language.md) (12) · [hand-object](tasks/hand-object.md) (5) · [action recognition](tasks/action-recognition.md) (3) · [dataset](tasks/dataset.md) (33) · [simulation](tasks/simulation.md) (2)
 
 ## Papers
+
+### 2027
+
+- `ICLR 2027` **EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction**  
+  Xiaopeng Lin, Aobotao Dai, Ruoqi Yang, Shijie Lian, Bin Yu, Zhaolong Shen, Weiming Zhang, Zhirui Zhang, Kai Chen, Zeke Xie, Bojun Cheng  
+  [[Project]](https://xplin13.github.io/EvUBody/) [[arXiv]](https://arxiv.org/abs/2612.33069) · Task: [pose](tasks/pose.md), [dataset](tasks/dataset.md)
+
+- `WACV 2027` **SEAM: Learning Pixel-to-Surface Correspondences across Events and Frames**  
+  Samuel Hodgson, Sangyun Shin, Niki Trigoni, Andrew Markham  
+  [[DOI]](https://openaccess.thecvf.com/content/WACV2027/papers/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.pdf) · Task: [mesh](tasks/mesh.md)
 
 ### 2026
 

@@ -7,11 +7,17 @@
 
 [← Back to the full list](../README.md) · [Filter on the web page](https://ryhara.github.io/awesome-event-based-hands/#task=pose)
 
-15 papers · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2021](#2021)
+16 papers · [2027](#2027) · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2021](#2021)
 
-Other tasks: [mesh](mesh.md) (10) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (12) · [hand-object](hand-object.md) (5) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (32) · [simulation](simulation.md) (2)
+Other tasks: [mesh](mesh.md) (11) · [tracking](tracking.md) (9) · [detection](detection.md) (5) · [segmentation](segmentation.md) (2) · [gesture recognition](gesture-recognition.md) (17) · [sign language](sign-language.md) (12) · [hand-object](hand-object.md) (5) · [action recognition](action-recognition.md) (3) · [dataset](dataset.md) (33) · [simulation](simulation.md) (2)
 
 ## Papers
+
+### 2027
+
+- `ICLR 2027` **EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction**  
+  Xiaopeng Lin, Aobotao Dai, Ruoqi Yang, Shijie Lian, Bin Yu, Zhaolong Shen, Weiming Zhang, Zhirui Zhang, Kai Chen, Zeke Xie, Bojun Cheng  
+  [[Project]](https://xplin13.github.io/EvUBody/) [[arXiv]](https://arxiv.org/abs/2612.33069) · Task: [pose](pose.md), [dataset](dataset.md)
 
 ### 2026
 

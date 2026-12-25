@@ -20,6 +20,26 @@
 #
 # Papers are grouped by year (newest first); within a year the order in this file is kept.
 
+# ---------------------------------------------------------------- 2027
+- title: "EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction"
+  authors: [Xiaopeng Lin, Aobotao Dai, Ruoqi Yang, Shijie Lian, Bin Yu, Zhaolong Shen, Weiming Zhang, Zhirui Zhang, Kai Chen, Zeke Xie, Bojun Cheng]
+  venue: ICLR
+  year: 2027
+  type: conference
+  task: [pose, dataset]
+  project: https://xplin13.github.io/EvUBody/
+  arxiv: 2612.33069
+  tags: [rgb-event fusion, upper body, synthetic data, dataset]
+
+- title: "SEAM: Learning Pixel-to-Surface Correspondences across Events and Frames"
+  authors: [Samuel Hodgson, Sangyun Shin, Niki Trigoni, Andrew Markham]
+  venue: WACV
+  year: 2027
+  type: conference
+  task: [mesh]
+  doi: https://openaccess.thecvf.com/content/WACV2027/papers/Hodgson_SEAM_Learning_Pixel-to-Surface_Correspondences_across_Events_and_Frames_WACV_2027_paper.pdf  # CVF open access PDF; replace with the IEEE Xplore DOI once assigned
+  tags: [dense correspondence, cross-modal, surface embedding, human body]  # dense pixel-to-surface (MANO / SMPL) correspondence, evaluated on EvRealHands and MMHPSD
+
 # ---------------------------------------------------------------- 2026
 - title: "EventEgoHands++: Event-based Egocentric 3D Hand Mesh Reconstruction with Real Dataset"
   authors: [Ryosei Hara, Wataru Ikeda, Masashi Hatano, Mariko Isogawa]
